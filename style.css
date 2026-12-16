@@ -6,13 +6,13 @@
 }
 
 body {
-  background-color: #fff8f0;
+  background-color: #ffffff;
   color: #333;
   line-height: 1.6;
 }
 
 header {
-  background-color: #ff8c42;
+  background-color: #4caf50;
   color: #fff;
   padding: 16px 24px;
   display: flex;
@@ -56,7 +56,7 @@ section {
 
 .hero h2 {
   font-size: 36px;
-  color: #e76f1f;
+  color: #2e7d32;
   margin-bottom: 12px;
 }
 
@@ -66,7 +66,7 @@ section {
 }
 
 button {
-  background-color: #ff8c42;
+  background-color: #4caf50;
   color: #fff;
   border: none;
   padding: 12px 28px;
@@ -76,11 +76,11 @@ button {
 }
 
 button:hover {
-  background-color: #e76f1f;
+  background-color: #2e7d32;
 }
 
 section h2 {
-  color: #e76f1f;
+  color: #2e7d32;
   margin-bottom: 20px;
   text-align: center;
 }
@@ -94,7 +94,7 @@ section h2 {
 
 .card {
   background-color: #fff;
-  border: 1px solid #ffd9bd;
+  border: 1px solid #c8e6c9;
   border-radius: 12px;
   padding: 24px;
   width: 280px;
@@ -102,13 +102,13 @@ section h2 {
 }
 
 .card h3 {
-  color: #e76f1f;
+  color: #2e7d32;
   margin-bottom: 10px;
 }
 
 blockquote {
   background-color: #fff;
-  border-left: 4px solid #ff8c42;
+  border-left: 4px solid #4caf50;
   padding: 16px 20px;
   margin-bottom: 16px;
   border-radius: 8px;
