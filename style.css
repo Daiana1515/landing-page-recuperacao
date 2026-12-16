@@ -1,0 +1,170 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+  background-color: #fff8f0;
+  color: #333;
+  line-height: 1.6;
+}
+
+header {
+  background-color: #ff8c42;
+  color: #fff;
+  padding: 16px 24px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+header h1 {
+  font-size: 28px;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 18px;
+  flex-wrap: wrap;
+}
+
+nav a {
+  color: #fff;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+nav a:hover {
+  text-decoration: underline;
+}
+
+section {
+  padding: 40px 24px;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.hero {
+  text-align: center;
+  padding: 64px 24px;
+}
+
+.hero h2 {
+  font-size: 36px;
+  color: #e76f1f;
+  margin-bottom: 12px;
+}
+
+.hero p {
+  font-size: 18px;
+  margin-bottom: 24px;
+}
+
+button {
+  background-color: #ff8c42;
+  color: #fff;
+  border: none;
+  padding: 12px 28px;
+  font-size: 16px;
+  border-radius: 24px;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #e76f1f;
+}
+
+section h2 {
+  color: #e76f1f;
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+.cards {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.card {
+  background-color: #fff;
+  border: 1px solid #ffd9bd;
+  border-radius: 12px;
+  padding: 24px;
+  width: 280px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+}
+
+.card h3 {
+  color: #e76f1f;
+  margin-bottom: 10px;
+}
+
+blockquote {
+  background-color: #fff;
+  border-left: 4px solid #ff8c42;
+  padding: 16px 20px;
+  margin-bottom: 16px;
+  border-radius: 8px;
+}
+
+#contato {
+  text-align: center;
+}
+
+footer {
+  background-color: #333;
+  color: #fff;
+  text-align: center;
+  padding: 20px;
+}
+
+.modal {
+  position: fixed;
+  inset: 0;
+  background-color: rgba(0, 0, 0, 0.5);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.modal-conteudo {
+  background-color: #fff;
+  padding: 32px;
+  border-radius: 12px;
+  text-align: center;
+  max-width: 90%;
+}
+
+.modal-conteudo h2 {
+  margin-bottom: 12px;
+}
+
+.modal-conteudo button {
+  margin-top: 16px;
+}
+
+.escondido {
+  display: none;
+}
+
+@media (max-width: 600px) {
+  .hero h2 {
+    font-size: 26px;
+  }
+
+  header {
+    justify-content: center;
+    text-align: center;
+  }
+
+  .card {
+    width: 100%;
+  }
+}
